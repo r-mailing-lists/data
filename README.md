@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,696** messages across **287** mailing lists
+**1,043,703** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -143,7 +143,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-package-devel            | 12,418   | 1,130   | May 2015      | Nov 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,650    | 1,318   | Apr 2008      | Nov 2026     |
+| r-sig-ecology              | 7,654    | 1,318   | Apr 2008      | Nov 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
 | r-sig-phylo                | 6,513    | 1,035   | Feb 2008      | Nov 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
@@ -154,7 +154,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | aroma-affymetrix           | 4,763    | 548     | Feb 2007      | Feb 2021     |
 | rqtl-disc                  | 4,744    | 626     | Sep 2004      | Oct 2026     |
 | rpy-list                   | 3,768    | 499     | Jan 2004      | Jun 2021     |
-| r-sig-debian               | 3,691    | 503     | Feb 2005      | Nov 2026     |
+| r-sig-debian               | 3,692    | 503     | Feb 2005      | Nov 2026     |
 | geomorph-r-package         | 3,652    | 394     | Jul 2016      | Nov 2026     |
 | davis-rug                  | 3,651    | 365     | Sep 2012      | May 2026     |
 | rpackageggir               | 3,417    | 525     | Nov 2014      | Jul 2025     |
@@ -248,7 +248,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-ecologia                 | 385      | 71      | Oct 2012      | Jun 2017     |
 | traminer-users             | 383      | 94      | May 2010      | Jul 2023     |
 | fedora-r-devel             | 378      | 20      | Apr 2006      | Mar 2020     |
-| r-study-tokyo              | 364      | 65      | Jan 2010      | Oct 2026     |
+| r-study-tokyo              | 365      | 65      | Jan 2010      | Nov 2026     |
 | rsiena-help                | 354      | 67      | Feb 2010      | May 2019     |
 | qtinterfaces-devel         | 349      | 22      | Sep 2009      | May 2014     |
 | rugbcn                     | 340      | 52      | Aug 2011      | Jul 2020     |
@@ -303,7 +303,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-package-xlsx             | 107      | 47      | Jan 2012      | Nov 2021     |
 | rspatial-devel             | 107      | 10      | Apr 2011      | Dec 2015     |
 | tlocoh-info                | 105      | 34      | Sep 2013      | May 2021     |
-| trophicposition-support    | 104      | 52      | May 2017      | Aug 2026     |
+| trophicposition-support    | 105      | 53      | May 2017      | Nov 2026     |
 | rqtl-announce              | 96       | 2       | Sep 2004      | Jul 2026     |
 | tropical-r                 | 95       | 22      | Aug 2012      | May 2016     |
 | comparegroupsforum         | 93       | 30      | Oct 2013      | Dec 2021     |
