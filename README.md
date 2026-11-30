@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,703** messages across **287** mailing lists
+**1,043,723** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -138,9 +138,9 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-inla-discussion-group    | 16,092   | 1,683   | Feb 2011      | Nov 2026     |
 | r-help-es                  | 15,408   | 899     | Mar 2009      | Sep 2026     |
 | r-sig-finance              | 15,319   | 2,133   | Jun 2004      | Nov 2026     |
-| r-sig-mac                  | 15,133   | 1,721   | Jan 1970      | Nov 2026     |
+| r-sig-mac                  | 15,144   | 1,721   | Jan 1970      | Nov 2026     |
 | stan-dev                   | 14,007   | 73      | Nov 2011      | Dec 2016     |
-| r-package-devel            | 12,418   | 1,130   | May 2015      | Nov 2026     |
+| r-package-devel            | 12,427   | 1,130   | May 2015      | Nov 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
 | r-sig-ecology              | 7,654    | 1,318   | Apr 2008      | Nov 2026     |
