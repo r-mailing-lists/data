@@ -213,7 +213,7 @@ r_devel <- rml_read("r-devel",
 str(r_devel)
 ```
 
-    Classes 'tbl' and 'data.frame': 63777 obs. of  5 variables:
+    Classes 'tbl' and 'data.frame': 63778 obs. of  5 variables:
      $ from_name: chr  "Martin Maechler" "Kurt Hornik" "Martin Maechler" "Martin Maechler" ...
      $ date     : POSIXct, format: "1997-04-01 08:28:56" "1997-04-01 08:35:43" ...
      $ subject  : chr  "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: Pretest Version + Notes --- write.table" "R-alpha: R0.50-pre6:  \"stack imbalance in ...\" //  is.vector(matrix...)" ...
@@ -248,7 +248,7 @@ head(contribs)
     1 Brian R…         19226         17 r-he… r-help:117… 1998-02-09T2… 2026-11-11T…
     2 Duncan …         12622         17 r-he… r-help:733… 1998-02-19T1… 2026-10-26T…
     3 David W…         11781         19 r-he… r-help:110… 2003-03-07T1… 2026-08-23T…
-    4 Peter D…         10838         13 r-he… r-help:707… 1997-04-01T0… 2026-10-29T…
+    4 Peter D…         10839         13 r-he… r-help:707… 1997-04-01T0… 2026-11-30T…
     5 Bob Car…         10399          4 stan… stan-users… 2011-11-07T1… 2017-06-06T…
     6 Gabor G…         10257         28 r-he… r-help:805… 2002-01-12T1… 2026-11-26T…
 
@@ -335,10 +335,10 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                                     38                                 37 
                      Dirk Eddelbuettel iuke-tier@ey m@iii@g oii uiow@@edu 
                                     30                                 22 
-                           Kurt Hornik                     Duncan Murdoch 
-                                    21                                 18 
-                        Peter Dalgaard                         Ben Bolker 
-                                    17                                 16 
+                           Kurt Hornik                     Peter Dalgaard 
+                                    21                                 17 
+                            Ben Bolker                     Duncan Murdoch 
+                                    16                                 16 
                          Simon Urbanek    Suharto Anggono Suharto Anggono 
                                     16                                 16 
 
@@ -427,11 +427,11 @@ contribs |>
 | Brian Ripley       |         19226 |         17 |
 | Duncan Murdoch     |         12622 |         17 |
 | David Winsemius    |         11781 |         19 |
-| Peter Dalgaard     |         10838 |         13 |
+| Peter Dalgaard     |         10839 |         13 |
 | Bob Carpenter      |         10399 |          4 |
 | Gabor Grothendieck |         10257 |         28 |
 | Uwe Ligges         |          8677 |         22 |
-| Dirk Eddelbuettel  |          8443 |         27 |
+| Dirk Eddelbuettel  |          8444 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5946 |         29 |
