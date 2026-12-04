@@ -331,8 +331,8 @@ recent <- r_devel[r_devel$date >= as.POSIXct(Sys.Date() - 365), ]
 head(sort(table(recent$from_name), decreasing = TRUE), 10)
 ```
 
-                       Martin Maechler                        Ivan Krylov 
-                                    38                                 37 
+                           Ivan Krylov                    Martin Maechler 
+                                    37                                 37 
                      Dirk Eddelbuettel iuke-tier@ey m@iii@g oii uiow@@edu 
                                     30                                 22 
                            Kurt Hornik                     Peter Dalgaard 
@@ -431,7 +431,7 @@ contribs |>
 | Bob Carpenter      |         10399 |          4 |
 | Gabor Grothendieck |         10257 |         28 |
 | Uwe Ligges         |          8677 |         22 |
-| Dirk Eddelbuettel  |          8444 |         27 |
+| Dirk Eddelbuettel  |          8446 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5946 |         29 |
