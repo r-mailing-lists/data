@@ -334,7 +334,7 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                            Ivan Krylov                    Martin Maechler 
                                     37                                 37 
                      Dirk Eddelbuettel iuke-tier@ey m@iii@g oii uiow@@edu 
-                                    30                                 22 
+                                    30                                 21 
                            Kurt Hornik                     Peter Dalgaard 
                                     21                                 17 
                             Ben Bolker                     Duncan Murdoch 
@@ -430,8 +430,8 @@ contribs |>
 | Peter Dalgaard     |         10839 |         13 |
 | Bob Carpenter      |         10399 |          4 |
 | Gabor Grothendieck |         10257 |         28 |
-| Uwe Ligges         |          8677 |         22 |
-| Dirk Eddelbuettel  |          8446 |         27 |
+| Uwe Ligges         |          8678 |         22 |
+| Dirk Eddelbuettel  |          8447 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5946 |         29 |

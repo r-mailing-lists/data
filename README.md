@@ -119,19 +119,19 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,795** messages across **287** mailing lists
+**1,043,806** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
 | r-help                     | 398,839  | 36,568  | Apr 1997      | Dec 2026     |
 | r-devel                    | 63,778   | 5,583   | Apr 1997      | Dec 2026     |
 | bioconductor               | 61,316   | 7,259   | Nov 2001      | Sep 2014     |
-| r-sig-geo                  | 29,591   | 3,457   | Jul 2003      | Nov 2026     |
+| r-sig-geo                  | 29,592   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
 | s-news                     | 23,817   | 4,035   | Feb 1998      | Dec 2010     |
-| lavaan                     | 23,464   | 3,179   | Sep 2012      | Dec 2026     |
+| lavaan                     | 23,465   | 3,179   | Sep 2012      | Dec 2026     |
 | shiny-discuss              | 23,336   | 3,762   | Nov 2012      | Jan 2024     |
-| bioc-devel                 | 21,621   | 1,709   | Mar 2004      | Dec 2026     |
+| bioc-devel                 | 21,622   | 1,710   | Mar 2004      | Dec 2026     |
 | ggplot2                    | 21,320   | 3,063   | Nov 2008      | Jan 2025     |
 | r-sig-mixed-models         | 20,687   | 3,093   | Jan 2007      | Nov 2026     |
 | r-br                       | 20,633   | 1,057   | Mar 2011      | Oct 2025     |
@@ -140,15 +140,15 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-sig-finance              | 15,319   | 2,133   | Jun 2004      | Nov 2026     |
 | r-sig-mac                  | 15,146   | 1,721   | Jan 1970      | Nov 2026     |
 | stan-dev                   | 14,007   | 73      | Nov 2011      | Dec 2016     |
-| r-package-devel            | 12,431   | 1,131   | May 2015      | Nov 2026     |
+| r-package-devel            | 12,435   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,659    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,660    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
 | r-sig-phylo                | 6,513    | 1,035   | Feb 2008      | Nov 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
 | rkward-devel               | 6,143    | 418     | Nov 2002      | Sep 2025     |
-| nimble-users               | 5,841    | 588     | Jul 2014      | Nov 2026     |
+| nimble-users               | 5,842    | 588     | Jul 2014      | Dec 2026     |
 | r-sig-meta-analysis        | 5,668    | 552     | Jun 2017      | Dec 2026     |
 | mirt-package               | 5,602    | 667     | Apr 2013      | Apr 2026     |
 | aroma-affymetrix           | 4,763    | 548     | Feb 2007      | Feb 2021     |
@@ -167,12 +167,12 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
 | debian-r                   | 2,488    | 130     | Feb 2018      | Dec 2026     |
-| dartr                      | 2,433    | 273     | Nov 2018      | Dec 2026     |
+| dartr                      | 2,434    | 273     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
 | r-sig-hpc                  | 2,152    | 382     | Oct 2008      | Dec 2024     |
 | adegenet-forum             | 1,994    | 453     | Feb 2008      | Feb 2025     |
-| hmecology                  | 1,975    | 346     | Dec 2012      | Nov 2026     |
+| hmecology                  | 1,976    | 346     | Dec 2012      | Dec 2026     |
 | knitr                      | 1,964    | 339     | Jan 2012      | Oct 2023     |
 | stats-rosuda-devel         | 1,938    | 358     | Sep 2006      | Jul 2017     |
 | grass-stats                | 1,892    | 189     | May 2001      | Nov 2024     |
