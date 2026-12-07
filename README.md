@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,815** messages across **287** mailing lists
+**1,043,817** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -191,7 +191,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | rattle-users               | 1,339    | 306     | Aug 2006      | Aug 2024     |
 | renjin-dev                 | 1,327    | 222     | Aug 2011      | Mar 2023     |
 | tmb-users                  | 1,323    | 178     | Jun 2016      | Oct 2026     |
-| genomic-sem-users          | 1,285    | 207     | Sep 2018      | Nov 2026     |
+| genomic-sem-users          | 1,287    | 207     | Sep 2018      | Dec 2026     |
 | r-sig-gui                  | 1,236    | 262     | Oct 2002      | Feb 2018     |
 | sparkr-dev                 | 1,226    | 93      | Aug 2014      | Sep 2019     |
 | rapache                    | 1,198    | 231     | May 2009      | Aug 2019     |

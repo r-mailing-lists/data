@@ -337,10 +337,10 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                                     30                                 20 
                            Kurt Hornik                     Peter Dalgaard 
                                     20                                 17 
-                            Ben Bolker                     Duncan Murdoch 
+                            Ben Bolker                      Simon Urbanek 
                                     16                                 16 
-                         Simon Urbanek    Suharto Anggono Suharto Anggono 
-                                    16                                 16 
+       Suharto Anggono Suharto Anggono                     Duncan Murdoch 
+                                    16                                 15 
 
 ## Reply network on r-devel
 
