@@ -119,37 +119,37 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,850** messages across **287** mailing lists
+**1,043,880** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
-| r-help                     | 398,839  | 36,568  | Apr 1997      | Dec 2026     |
-| r-devel                    | 63,778   | 5,583   | Apr 1997      | Dec 2026     |
+| r-help                     | 398,842  | 36,568  | Apr 1997      | Dec 2026     |
+| r-devel                    | 63,785   | 5,583   | Apr 1997      | Dec 2026     |
 | bioconductor               | 61,316   | 7,259   | Nov 2001      | Sep 2014     |
-| r-sig-geo                  | 29,592   | 3,457   | Jul 2003      | Dec 2026     |
+| r-sig-geo                  | 29,593   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
 | s-news                     | 23,817   | 4,035   | Feb 1998      | Dec 2010     |
 | lavaan                     | 23,473   | 3,182   | Sep 2012      | Dec 2026     |
 | shiny-discuss              | 23,336   | 3,762   | Nov 2012      | Jan 2024     |
-| bioc-devel                 | 21,626   | 1,710   | Mar 2004      | Dec 2026     |
+| bioc-devel                 | 21,629   | 1,711   | Mar 2004      | Dec 2026     |
 | ggplot2                    | 21,320   | 3,063   | Nov 2008      | Jan 2025     |
-| r-sig-mixed-models         | 20,687   | 3,093   | Jan 2007      | Nov 2026     |
+| r-sig-mixed-models         | 20,688   | 3,093   | Jan 2007      | Dec 2026     |
 | r-br                       | 20,633   | 1,057   | Mar 2011      | Oct 2025     |
 | r-inla-discussion-group    | 16,097   | 1,683   | Feb 2011      | Dec 2026     |
 | r-help-es                  | 15,408   | 899     | Mar 2009      | Sep 2026     |
 | r-sig-finance              | 15,323   | 2,133   | Jun 2004      | Dec 2026     |
 | r-sig-mac                  | 15,146   | 1,721   | Jan 1970      | Nov 2026     |
 | stan-dev                   | 14,007   | 73      | Nov 2011      | Dec 2016     |
-| r-package-devel            | 12,442   | 1,131   | May 2015      | Dec 2026     |
+| r-package-devel            | 12,444   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,664    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,669    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
-| r-sig-phylo                | 6,513    | 1,035   | Feb 2008      | Nov 2026     |
+| r-sig-phylo                | 6,514    | 1,035   | Feb 2008      | Dec 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
 | rkward-devel               | 6,143    | 418     | Nov 2002      | Sep 2025     |
-| nimble-users               | 5,848    | 588     | Jul 2014      | Dec 2026     |
-| r-sig-meta-analysis        | 5,668    | 552     | Jun 2017      | Dec 2026     |
+| nimble-users               | 5,849    | 588     | Jul 2014      | Dec 2026     |
+| r-sig-meta-analysis        | 5,669    | 552     | Jun 2017      | Dec 2026     |
 | mirt-package               | 5,602    | 667     | Apr 2013      | Apr 2026     |
 | aroma-affymetrix           | 4,763    | 548     | Feb 2007      | Feb 2021     |
 | rqtl-disc                  | 4,747    | 626     | Sep 2004      | Dec 2026     |
@@ -166,8 +166,8 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
-| debian-r                   | 2,491    | 130     | Feb 2018      | Dec 2026     |
-| dartr                      | 2,434    | 273     | Nov 2018      | Dec 2026     |
+| debian-r                   | 2,492    | 130     | Feb 2018      | Dec 2026     |
+| dartr                      | 2,435    | 273     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
 | r-sig-hpc                  | 2,152    | 382     | Oct 2008      | Dec 2024     |
@@ -269,7 +269,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | rnomads-user               | 198      | 40      | Sep 2014      | Apr 2023     |
 | r-ug-ottawa                | 197      | 66      | Jan 2009      | Dec 2022     |
 | sqldf                      | 193      | 66      | Feb 2013      | Feb 2021     |
-| bioconductor-teaching      | 190      | 23      | Jul 2020      | Dec 2026     |
+| bioconductor-teaching      | 191      | 23      | Jul 2020      | Dec 2026     |
 | r-sig-gr                   | 177      | 79      | Sep 2002      | Sep 2026     |
 | isorix                     | 176      | 30      | Apr 2021      | Nov 2026     |
 | breedr                     | 175      | 41      | Jul 2015      | Nov 2024     |
@@ -283,9 +283,9 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | tinn-r                     | 147      | 28      | Feb 2014      | Oct 2021     |
 | r-sig-windows              | 146      | 21      | Aug 2015      | Sep 2026     |
 | stitch-imputation          | 145      | 35      | Mar 2017      | Apr 2026     |
+| rkward                     | 143      | 18      | Oct 2025      | Dec 2026     |
 | tessera-users              | 142      | 28      | Jun 2014      | Jun 2016     |
 | mosaics-user-group         | 141      | 38      | Jun 2011      | Jan 2024     |
-| rkward                     | 141      | 18      | Oct 2025      | Nov 2026     |
 | segoptim-user-group        | 141      | 29      | Jan 2019      | Jan 2025     |
 | rworldmap                  | 140      | 55      | Jul 2013      | Oct 2021     |
 | garnett-users              | 138      | 38      | Feb 2019      | Aug 2026     |

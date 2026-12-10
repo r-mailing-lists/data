@@ -213,7 +213,7 @@ r_devel <- rml_read("r-devel",
 str(r_devel)
 ```
 
-    Classes 'tbl' and 'data.frame': 63778 obs. of  5 variables:
+    Classes 'tbl' and 'data.frame': 63785 obs. of  5 variables:
      $ from_name: chr  "Martin Maechler" "Kurt Hornik" "Martin Maechler" "Martin Maechler" ...
      $ date     : POSIXct, format: "1997-04-01 08:28:56" "1997-04-01 08:35:43" ...
      $ subject  : chr  "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: Pretest Version + Notes --- write.table" "R-alpha: R0.50-pre6:  \"stack imbalance in ...\" //  is.vector(matrix...)" ...
@@ -246,7 +246,7 @@ head(contribs)
       name     message_count list_count lists list_counts first_message last_message
     * <chr>            <int>      <int> <chr> <chr>       <chr>         <chr>       
     1 Brian R…         19226         17 r-he… r-help:117… 1998-02-09T2… 2026-11-11T…
-    2 Duncan …         12624         17 r-he… r-help:733… 1998-02-19T1… 2026-12-09T…
+    2 Duncan …         12625         17 r-he… r-help:733… 1998-02-19T1… 2026-12-09T…
     3 David W…         11781         19 r-he… r-help:110… 2003-03-07T1… 2026-08-23T…
     4 Peter D…         10839         13 r-he… r-help:707… 1997-04-01T0… 2026-11-30T…
     5 Bob Car…         10399          4 stan… stan-users… 2011-11-07T1… 2017-06-06T…
@@ -337,10 +337,10 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                                     30                                 20 
                            Kurt Hornik                     Peter Dalgaard 
                                     19                                 17 
-                            Ben Bolker                      Simon Urbanek 
+                         Simon Urbanek                         Ben Bolker 
+                                    17                                 16 
+                        Duncan Murdoch    Suharto Anggono Suharto Anggono 
                                     16                                 16 
-       Suharto Anggono Suharto Anggono                     Duncan Murdoch 
-                                    16                                 15 
 
 ## Reply network on r-devel
 
@@ -425,17 +425,17 @@ contribs |>
 | name               | message_count | list_count |
 |:-------------------|--------------:|-----------:|
 | Brian Ripley       |         19226 |         17 |
-| Duncan Murdoch     |         12624 |         17 |
+| Duncan Murdoch     |         12625 |         17 |
 | David Winsemius    |         11781 |         19 |
 | Peter Dalgaard     |         10839 |         13 |
 | Bob Carpenter      |         10399 |          4 |
 | Gabor Grothendieck |         10257 |         28 |
 | Uwe Ligges         |          8678 |         22 |
-| Dirk Eddelbuettel  |          8448 |         27 |
+| Dirk Eddelbuettel  |          8449 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5946 |         29 |
-| Simon Urbanek      |          4960 |         18 |
+| Simon Urbanek      |          4961 |         18 |
 | Roger Bivand       |          4790 |         19 |
 | Hadley Wickham     |          4636 |         27 |
 | Ben Goodrich       |          4474 |          7 |
