@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,880** messages across **287** mailing lists
+**1,043,897** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -143,26 +143,26 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-package-devel            | 12,444   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,669    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,670    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
 | r-sig-phylo                | 6,514    | 1,035   | Feb 2008      | Dec 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
 | rkward-devel               | 6,143    | 418     | Nov 2002      | Sep 2025     |
-| nimble-users               | 5,849    | 588     | Jul 2014      | Dec 2026     |
+| nimble-users               | 5,851    | 588     | Jul 2014      | Dec 2026     |
 | r-sig-meta-analysis        | 5,669    | 552     | Jun 2017      | Dec 2026     |
 | mirt-package               | 5,602    | 667     | Apr 2013      | Apr 2026     |
 | aroma-affymetrix           | 4,763    | 548     | Feb 2007      | Feb 2021     |
 | rqtl-disc                  | 4,747    | 626     | Sep 2004      | Dec 2026     |
 | rpy-list                   | 3,768    | 499     | Jan 2004      | Jun 2021     |
 | r-sig-debian               | 3,707    | 504     | Feb 2005      | Dec 2026     |
-| geomorph-r-package         | 3,654    | 394     | Jul 2016      | Dec 2026     |
+| geomorph-r-package         | 3,655    | 394     | Jul 2016      | Dec 2026     |
 | davis-rug                  | 3,651    | 365     | Sep 2012      | May 2026     |
 | rpackageggir               | 3,417    | 525     | Nov 2014      | Jul 2025     |
 | datatable-help             | 3,415    | 439     | Mar 2010      | Apr 2018     |
 | israel-r-user-group        | 3,141    | 204     | Aug 2009      | Mar 2021     |
 | methylkit-discussion       | 3,131    | 532     | May 2013      | Jul 2026     |
 | statnet-help               | 3,105    | 592     | Apr 2006      | Nov 2026     |
-| ctmm-user                  | 3,031    | 420     | Feb 2017      | Dec 2026     |
+| ctmm-user                  | 3,032    | 420     | Feb 2017      | Dec 2026     |
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
@@ -208,7 +208,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | cardinalmsi                | 950      | 134     | Feb 2015      | Mar 2025     |
 | r-sig-fedora               | 931      | 129     | May 2008      | Apr 2026     |
 | braingraph-help            | 892      | 88      | Dec 2015      | May 2025     |
-| r-sig-teaching             | 886      | 222     | Oct 2006      | Sep 2026     |
+| r-sig-teaching             | 890      | 222     | Oct 2006      | Dec 2026     |
 | rkoholiki                  | 852      | 93      | Nov 2009      | Dec 2025     |
 | subread                    | 839      | 136     | Jul 2013      | Apr 2021     |
 | wallaceecomod              | 839      | 179     | Jan 2017      | Sep 2026     |
@@ -219,14 +219,14 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | fieldimager                | 726      | 102     | Mar 2020      | Nov 2026     |
 | phylobase-devl             | 724      | 28      | Feb 2008      | Apr 2014     |
 | r-announce                 | 715      | 111     | Apr 1997      | Oct 2026     |
+| r-sig-epi                  | 698      | 166     | Nov 2005      | Dec 2026     |
 | r-sig-dynamic-models       | 697      | 159     | Oct 2009      | Mar 2026     |
-| r-sig-epi                  | 697      | 166     | Nov 2005      | Dec 2026     |
 | sequenza-user-group        | 694      | 156     | Aug 2014      | Oct 2026     |
 | ggvis                      | 667      | 179     | Aug 2013      | Jun 2024     |
 | nat-user                   | 639      | 103     | Apr 2015      | Jan 2026     |
 | tsdyn                      | 634      | 83      | Dec 2006      | Feb 2024     |
 | matchit                    | 614      | 158     | Feb 2007      | Jan 2020     |
-| r-sig-genetics             | 610      | 61      | May 2008      | Dec 2026     |
+| r-sig-genetics             | 611      | 61      | May 2008      | Dec 2026     |
 | irace-package              | 594      | 102     | Jul 2016      | Sep 2025     |
 | hbayesdm-users             | 562      | 120     | Dec 2016      | Apr 2026     |
 | rdevtools                  | 561      | 127     | Mar 2012      | Jan 2023     |
@@ -280,10 +280,10 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | mediation-information      | 158      | 31      | May 2011      | Jan 2021     |
 | metacoder-discussions      | 154      | 41      | Feb 2017      | Apr 2026     |
 | cranvas                    | 153      | 25      | Jun 2011      | Dec 2015     |
+| rkward                     | 149      | 18      | Oct 2025      | Dec 2026     |
 | tinn-r                     | 147      | 28      | Feb 2014      | Oct 2021     |
 | r-sig-windows              | 146      | 21      | Aug 2015      | Sep 2026     |
 | stitch-imputation          | 145      | 35      | Mar 2017      | Apr 2026     |
-| rkward                     | 143      | 18      | Oct 2025      | Dec 2026     |
 | tessera-users              | 142      | 28      | Jun 2014      | Jun 2016     |
 | mosaics-user-group         | 141      | 38      | Jun 2011      | Jan 2024     |
 | segoptim-user-group        | 141      | 29      | Jan 2019      | Jan 2025     |
