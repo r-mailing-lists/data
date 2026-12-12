@@ -119,12 +119,12 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,897** messages across **287** mailing lists
+**1,043,909** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
 | r-help                     | 398,842  | 36,568  | Apr 1997      | Dec 2026     |
-| r-devel                    | 63,785   | 5,583   | Apr 1997      | Dec 2026     |
+| r-devel                    | 63,787   | 5,584   | Apr 1997      | Dec 2026     |
 | bioconductor               | 61,316   | 7,259   | Nov 2001      | Sep 2014     |
 | r-sig-geo                  | 29,593   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
@@ -143,12 +143,12 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-package-devel            | 12,444   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,670    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,672    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
 | r-sig-phylo                | 6,514    | 1,035   | Feb 2008      | Dec 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
 | rkward-devel               | 6,143    | 418     | Nov 2002      | Sep 2025     |
-| nimble-users               | 5,851    | 588     | Jul 2014      | Dec 2026     |
+| nimble-users               | 5,852    | 589     | Jul 2014      | Dec 2026     |
 | r-sig-meta-analysis        | 5,669    | 552     | Jun 2017      | Dec 2026     |
 | mirt-package               | 5,602    | 667     | Apr 2013      | Apr 2026     |
 | aroma-affymetrix           | 4,763    | 548     | Feb 2007      | Feb 2021     |
@@ -167,7 +167,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
 | debian-r                   | 2,492    | 130     | Feb 2018      | Dec 2026     |
-| dartr                      | 2,435    | 273     | Nov 2018      | Dec 2026     |
+| dartr                      | 2,436    | 273     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
 | r-sig-hpc                  | 2,152    | 382     | Oct 2008      | Dec 2024     |
@@ -207,8 +207,8 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | amelia                     | 983      | 301     | Apr 2002      | Apr 2013     |
 | cardinalmsi                | 950      | 134     | Feb 2015      | Mar 2025     |
 | r-sig-fedora               | 931      | 129     | May 2008      | Apr 2026     |
+| r-sig-teaching             | 896      | 222     | Oct 2006      | Dec 2026     |
 | braingraph-help            | 892      | 88      | Dec 2015      | May 2025     |
-| r-sig-teaching             | 890      | 222     | Oct 2006      | Dec 2026     |
 | rkoholiki                  | 852      | 93      | Nov 2009      | Dec 2025     |
 | subread                    | 839      | 136     | Jul 2013      | Apr 2021     |
 | wallaceecomod              | 839      | 179     | Jan 2017      | Sep 2026     |
