@@ -213,7 +213,7 @@ r_devel <- rml_read("r-devel",
 str(r_devel)
 ```
 
-    Classes 'tbl' and 'data.frame': 63787 obs. of  5 variables:
+    Classes 'tbl' and 'data.frame': 63791 obs. of  5 variables:
      $ from_name: chr  "Martin Maechler" "Kurt Hornik" "Martin Maechler" "Martin Maechler" ...
      $ date     : POSIXct, format: "1997-04-01 08:28:56" "1997-04-01 08:35:43" ...
      $ subject  : chr  "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: Pretest Version + Notes --- write.table" "R-alpha: R0.50-pre6:  \"stack imbalance in ...\" //  is.vector(matrix...)" ...
@@ -431,7 +431,7 @@ contribs |>
 | Bob Carpenter      |         10399 |          4 |
 | Gabor Grothendieck |         10257 |         28 |
 | Uwe Ligges         |          8678 |         22 |
-| Dirk Eddelbuettel  |          8449 |         27 |
+| Dirk Eddelbuettel  |          8450 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5947 |         29 |

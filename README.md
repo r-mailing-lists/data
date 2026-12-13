@@ -119,12 +119,12 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,909** messages across **287** mailing lists
+**1,043,917** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
 | r-help                     | 398,842  | 36,568  | Apr 1997      | Dec 2026     |
-| r-devel                    | 63,787   | 5,584   | Apr 1997      | Dec 2026     |
+| r-devel                    | 63,791   | 5,584   | Apr 1997      | Dec 2026     |
 | bioconductor               | 61,316   | 7,259   | Nov 2001      | Sep 2014     |
 | r-sig-geo                  | 29,593   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
@@ -166,7 +166,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
-| debian-r                   | 2,492    | 130     | Feb 2018      | Dec 2026     |
+| debian-r                   | 2,495    | 130     | Feb 2018      | Dec 2026     |
 | dartr                      | 2,436    | 273     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
@@ -207,7 +207,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | amelia                     | 983      | 301     | Apr 2002      | Apr 2013     |
 | cardinalmsi                | 950      | 134     | Feb 2015      | Mar 2025     |
 | r-sig-fedora               | 931      | 129     | May 2008      | Apr 2026     |
-| r-sig-teaching             | 896      | 222     | Oct 2006      | Dec 2026     |
+| r-sig-teaching             | 897      | 222     | Oct 2006      | Dec 2026     |
 | braingraph-help            | 892      | 88      | Dec 2015      | May 2025     |
 | rkoholiki                  | 852      | 93      | Nov 2009      | Dec 2025     |
 | subread                    | 839      | 136     | Jul 2013      | Apr 2021     |
