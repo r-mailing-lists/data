@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,917** messages across **287** mailing lists
+**1,043,927** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -129,7 +129,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-sig-geo                  | 29,593   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
 | s-news                     | 23,817   | 4,035   | Feb 1998      | Dec 2010     |
-| lavaan                     | 23,473   | 3,182   | Sep 2012      | Dec 2026     |
+| lavaan                     | 23,474   | 3,183   | Sep 2012      | Dec 2026     |
 | shiny-discuss              | 23,336   | 3,762   | Nov 2012      | Jan 2024     |
 | bioc-devel                 | 21,629   | 1,711   | Mar 2004      | Dec 2026     |
 | ggplot2                    | 21,320   | 3,063   | Nov 2008      | Jan 2025     |
@@ -140,10 +140,10 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-sig-finance              | 15,323   | 2,133   | Jun 2004      | Dec 2026     |
 | r-sig-mac                  | 15,146   | 1,721   | Jan 1970      | Nov 2026     |
 | stan-dev                   | 14,007   | 73      | Nov 2011      | Dec 2016     |
-| r-package-devel            | 12,444   | 1,131   | May 2015      | Dec 2026     |
+| r-package-devel            | 12,445   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,672    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,673    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
 | r-sig-phylo                | 6,514    | 1,035   | Feb 2008      | Dec 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
@@ -166,8 +166,8 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
-| debian-r                   | 2,495    | 130     | Feb 2018      | Dec 2026     |
-| dartr                      | 2,436    | 273     | Nov 2018      | Dec 2026     |
+| debian-r                   | 2,500    | 130     | Feb 2018      | Dec 2026     |
+| dartr                      | 2,437    | 274     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
 | r-sig-hpc                  | 2,152    | 382     | Oct 2008      | Dec 2024     |
@@ -226,7 +226,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | nat-user                   | 639      | 103     | Apr 2015      | Jan 2026     |
 | tsdyn                      | 634      | 83      | Dec 2006      | Feb 2024     |
 | matchit                    | 614      | 158     | Feb 2007      | Jan 2020     |
-| r-sig-genetics             | 611      | 61      | May 2008      | Dec 2026     |
+| r-sig-genetics             | 612      | 61      | May 2008      | Dec 2026     |
 | irace-package              | 594      | 102     | Jul 2016      | Sep 2025     |
 | hbayesdm-users             | 562      | 120     | Dec 2016      | Apr 2026     |
 | rdevtools                  | 561      | 127     | Mar 2012      | Jan 2023     |

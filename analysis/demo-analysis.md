@@ -331,8 +331,8 @@ recent <- r_devel[r_devel$date >= as.POSIXct(Sys.Date() - 365), ]
 head(sort(table(recent$from_name), decreasing = TRUE), 10)
 ```
 
-                           Ivan Krylov                    Martin Maechler 
-                                    36                                 36 
+                       Martin Maechler                        Ivan Krylov 
+                                    36                                 35 
                      Dirk Eddelbuettel iuke-tier@ey m@iii@g oii uiow@@edu 
                                     30                                 20 
                            Kurt Hornik                     Peter Dalgaard 
@@ -340,7 +340,7 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                          Simon Urbanek                         Ben Bolker 
                                     17                                 16 
                         Duncan Murdoch    Suharto Anggono Suharto Anggono 
-                                    16                                 16 
+                                    16                                 15 
 
 ## Reply network on r-devel
 
