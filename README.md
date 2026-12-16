@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,927** messages across **287** mailing lists
+**1,043,944** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -129,21 +129,21 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-sig-geo                  | 29,593   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
 | s-news                     | 23,817   | 4,035   | Feb 1998      | Dec 2010     |
-| lavaan                     | 23,474   | 3,183   | Sep 2012      | Dec 2026     |
+| lavaan                     | 23,476   | 3,183   | Sep 2012      | Dec 2026     |
 | shiny-discuss              | 23,336   | 3,762   | Nov 2012      | Jan 2024     |
-| bioc-devel                 | 21,629   | 1,711   | Mar 2004      | Dec 2026     |
+| bioc-devel                 | 21,632   | 1,711   | Mar 2004      | Dec 2026     |
 | ggplot2                    | 21,320   | 3,063   | Nov 2008      | Jan 2025     |
 | r-sig-mixed-models         | 20,688   | 3,093   | Jan 2007      | Dec 2026     |
 | r-br                       | 20,633   | 1,057   | Mar 2011      | Oct 2025     |
 | r-inla-discussion-group    | 16,097   | 1,683   | Feb 2011      | Dec 2026     |
 | r-help-es                  | 15,408   | 899     | Mar 2009      | Sep 2026     |
 | r-sig-finance              | 15,323   | 2,133   | Jun 2004      | Dec 2026     |
-| r-sig-mac                  | 15,146   | 1,721   | Jan 1970      | Nov 2026     |
+| r-sig-mac                  | 15,147   | 1,721   | Jan 1970      | Dec 2026     |
 | stan-dev                   | 14,007   | 73      | Nov 2011      | Dec 2016     |
 | r-package-devel            | 12,445   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,736    | 1,059   | Feb 2010      | Nov 2026     |
-| r-sig-ecology              | 7,673    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,674    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,855    | 1,278   | Sep 1998      | Oct 2026     |
 | r-sig-phylo                | 6,514    | 1,035   | Feb 2008      | Dec 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
@@ -166,13 +166,13 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,642    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
-| debian-r                   | 2,500    | 130     | Feb 2018      | Dec 2026     |
-| dartr                      | 2,437    | 274     | Nov 2018      | Dec 2026     |
+| debian-r                   | 2,506    | 130     | Feb 2018      | Dec 2026     |
+| dartr                      | 2,438    | 274     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
 | r-sig-hpc                  | 2,152    | 382     | Oct 2008      | Dec 2024     |
 | adegenet-forum             | 1,994    | 453     | Feb 2008      | Feb 2025     |
-| hmecology                  | 1,976    | 346     | Dec 2012      | Dec 2026     |
+| hmecology                  | 1,977    | 346     | Dec 2012      | Dec 2026     |
 | knitr                      | 1,964    | 339     | Jan 2012      | Oct 2023     |
 | stats-rosuda-devel         | 1,938    | 358     | Sep 2006      | Jul 2017     |
 | grass-stats                | 1,892    | 189     | May 2001      | Nov 2024     |
@@ -281,8 +281,8 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | metacoder-discussions      | 154      | 41      | Feb 2017      | Apr 2026     |
 | cranvas                    | 153      | 25      | Jun 2011      | Dec 2015     |
 | rkward                     | 149      | 18      | Oct 2025      | Dec 2026     |
+| r-sig-windows              | 148      | 22      | Aug 2015      | Dec 2026     |
 | tinn-r                     | 147      | 28      | Feb 2014      | Oct 2021     |
-| r-sig-windows              | 146      | 21      | Aug 2015      | Sep 2026     |
 | stitch-imputation          | 145      | 35      | Mar 2017      | Apr 2026     |
 | tessera-users              | 142      | 28      | Jun 2014      | Jun 2016     |
 | mosaics-user-group         | 141      | 38      | Jun 2011      | Jan 2024     |
