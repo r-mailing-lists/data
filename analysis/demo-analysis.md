@@ -245,7 +245,7 @@ head(contribs)
     # A data frame: 6 × 7
       name     message_count list_count lists list_counts first_message last_message
     * <chr>            <int>      <int> <chr> <chr>       <chr>         <chr>       
-    1 Brian R…         19226         17 r-he… r-help:117… 1998-02-09T2… 2026-11-11T…
+    1 Brian R…         19227         17 r-he… r-help:117… 1998-02-09T2… 2026-12-15T…
     2 Duncan …         12625         17 r-he… r-help:733… 1998-02-19T1… 2026-12-09T…
     3 David W…         11781         19 r-he… r-help:110… 2003-03-07T1… 2026-08-23T…
     4 Peter D…         10839         13 r-he… r-help:707… 1997-04-01T0… 2026-11-30T…
@@ -424,7 +424,7 @@ contribs |>
 
 | name               | message_count | list_count |
 |:-------------------|--------------:|-----------:|
-| Brian Ripley       |         19226 |         17 |
+| Brian Ripley       |         19227 |         17 |
 | Duncan Murdoch     |         12625 |         17 |
 | David Winsemius    |         11781 |         19 |
 | Peter Dalgaard     |         10839 |         13 |

@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,944** messages across **287** mailing lists
+**1,043,948** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -138,7 +138,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-inla-discussion-group    | 16,097   | 1,683   | Feb 2011      | Dec 2026     |
 | r-help-es                  | 15,408   | 899     | Mar 2009      | Sep 2026     |
 | r-sig-finance              | 15,323   | 2,133   | Jun 2004      | Dec 2026     |
-| r-sig-mac                  | 15,147   | 1,721   | Jan 1970      | Dec 2026     |
+| r-sig-mac                  | 15,150   | 1,721   | Jan 1970      | Dec 2026     |
 | stan-dev                   | 14,007   | 73      | Nov 2011      | Dec 2016     |
 | r-package-devel            | 12,445   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
@@ -172,7 +172,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
 | r-sig-hpc                  | 2,152    | 382     | Oct 2008      | Dec 2024     |
 | adegenet-forum             | 1,994    | 453     | Feb 2008      | Feb 2025     |
-| hmecology                  | 1,977    | 346     | Dec 2012      | Dec 2026     |
+| hmecology                  | 1,978    | 346     | Dec 2012      | Dec 2026     |
 | knitr                      | 1,964    | 339     | Jan 2012      | Oct 2023     |
 | stats-rosuda-devel         | 1,938    | 358     | Sep 2006      | Jul 2017     |
 | grass-stats                | 1,892    | 189     | May 2001      | Nov 2024     |
