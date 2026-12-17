@@ -435,7 +435,7 @@ contribs |>
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5947 |         29 |
-| Simon Urbanek      |          4961 |         18 |
+| Simon Urbanek      |          4962 |         18 |
 | Roger Bivand       |          4790 |         19 |
 | Hadley Wickham     |          4636 |         27 |
 | Ben Goodrich       |          4474 |          7 |
