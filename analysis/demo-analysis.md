@@ -213,7 +213,7 @@ r_devel <- rml_read("r-devel",
 str(r_devel)
 ```
 
-    Classes 'tbl' and 'data.frame': 63797 obs. of  5 variables:
+    Classes 'tbl' and 'data.frame': 63798 obs. of  5 variables:
      $ from_name: chr  "Martin Maechler" "Kurt Hornik" "Martin Maechler" "Martin Maechler" ...
      $ date     : POSIXct, format: "1997-04-01 08:28:56" "1997-04-01 08:35:43" ...
      $ subject  : chr  "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: Pretest Version + Notes --- write.table" "R-alpha: R0.50-pre6:  \"stack imbalance in ...\" //  is.vector(matrix...)" ...
@@ -331,8 +331,8 @@ recent <- r_devel[r_devel$date >= as.POSIXct(Sys.Date() - 365), ]
 head(sort(table(recent$from_name), decreasing = TRUE), 10)
 ```
 
-                           Ivan Krylov                    Martin Maechler 
-                                    35                                 35 
+                       Martin Maechler                        Ivan Krylov 
+                                    36                                 35 
                      Dirk Eddelbuettel iuke-tier@ey m@iii@g oii uiow@@edu 
                                     30                                 20 
                            Kurt Hornik                     Peter Dalgaard 
@@ -434,9 +434,9 @@ contribs |>
 | Dirk Eddelbuettel  |          8453 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
-| Martin Maechler    |          5947 |         29 |
+| Martin Maechler    |          5948 |         29 |
 | Simon Urbanek      |          4962 |         18 |
-| Roger Bivand       |          4790 |         19 |
+| Roger Bivand       |          4791 |         19 |
 | Hadley Wickham     |          4636 |         27 |
 | Ben Goodrich       |          4474 |          7 |
 | jim holtman        |          4469 |          8 |
