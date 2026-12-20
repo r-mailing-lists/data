@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,977** messages across **287** mailing lists
+**1,043,981** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -166,7 +166,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,643    | 393     | Jan 2014      | Dec 2026     |
 | secrgroup                  | 2,551    | 335     | Nov 2013      | Nov 2026     |
-| debian-r                   | 2,506    | 130     | Feb 2018      | Dec 2026     |
+| debian-r                   | 2,508    | 130     | Feb 2018      | Dec 2026     |
 | dartr                      | 2,439    | 274     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |
 | rhadoop                    | 2,167    | 385     | Feb 2012      | May 2016     |
@@ -281,7 +281,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | metacoder-discussions      | 154      | 41      | Feb 2017      | Apr 2026     |
 | cranvas                    | 153      | 25      | Jun 2011      | Dec 2015     |
 | r-sig-windows              | 151      | 24      | Aug 2015      | Dec 2026     |
-| rkward                     | 149      | 18      | Oct 2025      | Dec 2026     |
+| rkward                     | 151      | 19      | Oct 2025      | Dec 2026     |
 | tinn-r                     | 147      | 28      | Feb 2014      | Oct 2021     |
 | stitch-imputation          | 145      | 35      | Mar 2017      | Apr 2026     |
 | tessera-users              | 142      | 28      | Jun 2014      | Jun 2016     |
