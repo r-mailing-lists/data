@@ -119,11 +119,11 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,043,999** messages across **287** mailing lists
+**1,044,001** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
-| r-help                     | 398,844  | 36,568  | Apr 1997      | Dec 2026     |
+| r-help                     | 398,845  | 36,568  | Apr 1997      | Dec 2026     |
 | r-devel                    | 63,800   | 5,585   | Apr 1997      | Dec 2026     |
 | bioconductor               | 61,316   | 7,259   | Nov 2001      | Sep 2014     |
 | r-sig-geo                  | 29,595   | 3,457   | Jul 2003      | Dec 2026     |
@@ -165,7 +165,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | ctmm-user                  | 3,032    | 420     | Feb 2017      | Dec 2026     |
 | manipulatr                 | 2,804    | 528     | Mar 2009      | Dec 2023     |
 | msstats                    | 2,644    | 393     | Jan 2014      | Dec 2026     |
-| secrgroup                  | 2,554    | 336     | Nov 2013      | Dec 2026     |
+| secrgroup                  | 2,555    | 336     | Nov 2013      | Dec 2026     |
 | debian-r                   | 2,508    | 130     | Feb 2018      | Dec 2026     |
 | dartr                      | 2,439    | 274     | Nov 2018      | Dec 2026     |
 | bioc-sig-sequencing        | 2,295    | 227     | Feb 2008      | Sep 2011     |

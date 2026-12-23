@@ -332,15 +332,15 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
 ```
 
                        Martin Maechler                        Ivan Krylov 
-                                    36                                 34 
+                                    36                                 33 
                      Dirk Eddelbuettel                        Kurt Hornik 
-                                    30                                 21 
+                                    30                                 20 
     iuke-tier@ey m@iii@g oii uiow@@edu                     Peter Dalgaard 
-                                    19                                 17 
-                         Simon Urbanek                         Ben Bolker 
+                                    18                                 17 
+                         Simon Urbanek                     Duncan Murdoch 
                                     17                                 16 
-                        Duncan Murdoch    Suharto Anggono Suharto Anggono 
-                                    16                                 15 
+                            Ben Bolker    Suharto Anggono Suharto Anggono 
+                                    15                                 15 
 
 ## Reply network on r-devel
 
