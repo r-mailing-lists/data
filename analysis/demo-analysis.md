@@ -431,7 +431,7 @@ contribs |>
 | Bob Carpenter      |         10399 |          4 |
 | Gabor Grothendieck |         10259 |         28 |
 | Uwe Ligges         |          8678 |         22 |
-| Dirk Eddelbuettel  |          8455 |         27 |
+| Dirk Eddelbuettel  |          8456 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
 | Martin Maechler    |          5948 |         29 |
