@@ -213,7 +213,7 @@ r_devel <- rml_read("r-devel",
 str(r_devel)
 ```
 
-    Classes 'tbl' and 'data.frame': 63800 obs. of  5 variables:
+    Classes 'tbl' and 'data.frame': 63803 obs. of  5 variables:
      $ from_name: chr  "Martin Maechler" "Kurt Hornik" "Martin Maechler" "Martin Maechler" ...
      $ date     : POSIXct, format: "1997-04-01 08:28:56" "1997-04-01 08:35:43" ...
      $ subject  : chr  "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: Pretest Version + Notes --- write.table" "R-alpha: R0.50-pre6:  \"stack imbalance in ...\" //  is.vector(matrix...)" ...
@@ -332,7 +332,7 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
 ```
 
                        Martin Maechler                        Ivan Krylov 
-                                    36                                 33 
+                                    37                                 34 
                      Dirk Eddelbuettel                        Kurt Hornik 
                                     30                                 20 
     iuke-tier@ey m@iii@g oii uiow@@edu                     Peter Dalgaard 
@@ -340,7 +340,7 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                          Simon Urbanek                     Duncan Murdoch 
                                     17                                 16 
                             Ben Bolker    Suharto Anggono Suharto Anggono 
-                                    15                                 15 
+                                    15                                 14 
 
 ## Reply network on r-devel
 
@@ -434,7 +434,7 @@ contribs |>
 | Dirk Eddelbuettel  |          8456 |         27 |
 | Ben Bolker         |          6556 |         18 |
 | Bert Gunter        |          6053 |         11 |
-| Martin Maechler    |          5948 |         29 |
+| Martin Maechler    |          5949 |         29 |
 | Simon Urbanek      |          4962 |         18 |
 | Roger Bivand       |          4791 |         19 |
 | Hadley Wickham     |          4636 |         27 |

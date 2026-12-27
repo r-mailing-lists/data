@@ -119,19 +119,19 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,044,026** messages across **287** mailing lists
+**1,044,032** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
 | r-help                     | 398,848  | 36,568  | Apr 1997      | Dec 2026     |
-| r-devel                    | 63,800   | 5,585   | Apr 1997      | Dec 2026     |
+| r-devel                    | 63,803   | 5,585   | Apr 1997      | Dec 2026     |
 | bioconductor               | 61,316   | 7,259   | Nov 2001      | Sep 2014     |
 | r-sig-geo                  | 29,595   | 3,457   | Jul 2003      | Dec 2026     |
 | stan-users                 | 26,736   | 1,416   | Aug 2012      | Jun 2017     |
 | s-news                     | 23,817   | 4,035   | Feb 1998      | Dec 2010     |
 | lavaan                     | 23,479   | 3,184   | Sep 2012      | Dec 2026     |
 | shiny-discuss              | 23,336   | 3,762   | Nov 2012      | Jan 2024     |
-| bioc-devel                 | 21,642   | 1,716   | Mar 2004      | Dec 2026     |
+| bioc-devel                 | 21,643   | 1,716   | Mar 2004      | Dec 2026     |
 | ggplot2                    | 21,320   | 3,063   | Nov 2008      | Jan 2025     |
 | r-sig-mixed-models         | 20,689   | 3,093   | Jan 2007      | Dec 2026     |
 | r-br                       | 20,633   | 1,057   | Mar 2011      | Oct 2025     |
@@ -191,7 +191,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | rattle-users               | 1,339    | 306     | Aug 2006      | Aug 2024     |
 | renjin-dev                 | 1,327    | 222     | Aug 2011      | Mar 2023     |
 | tmb-users                  | 1,323    | 178     | Jun 2016      | Oct 2026     |
-| genomic-sem-users          | 1,289    | 207     | Sep 2018      | Dec 2026     |
+| genomic-sem-users          | 1,291    | 207     | Sep 2018      | Dec 2026     |
 | r-sig-gui                  | 1,236    | 262     | Oct 2002      | Feb 2018     |
 | sparkr-dev                 | 1,226    | 93      | Aug 2014      | Sep 2019     |
 | rapache                    | 1,198    | 231     | May 2009      | Aug 2019     |
