@@ -213,7 +213,7 @@ r_devel <- rml_read("r-devel",
 str(r_devel)
 ```
 
-    Classes 'tbl' and 'data.frame': 63803 obs. of  5 variables:
+    Classes 'tbl' and 'data.frame': 63805 obs. of  5 variables:
      $ from_name: chr  "Martin Maechler" "Kurt Hornik" "Martin Maechler" "Martin Maechler" ...
      $ date     : POSIXct, format: "1997-04-01 08:28:56" "1997-04-01 08:35:43" ...
      $ subject  : chr  "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: R-Prerelease  ---- Mailing list  \"R-devel\"" "R-alpha: Re: Pretest Version + Notes --- write.table" "R-alpha: R0.50-pre6:  \"stack imbalance in ...\" //  is.vector(matrix...)" ...
@@ -332,11 +332,11 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
 ```
 
                        Martin Maechler                        Ivan Krylov 
-                                    37                                 34 
+                                    37                                 35 
                      Dirk Eddelbuettel                        Kurt Hornik 
-                                    30                                 20 
+                                    30                                 21 
     iuke-tier@ey m@iii@g oii uiow@@edu                     Peter Dalgaard 
-                                    18                                 17 
+                                    17                                 17 
                          Simon Urbanek                     Duncan Murdoch 
                                     17                                 16 
                             Ben Bolker    Suharto Anggono Suharto Anggono 
