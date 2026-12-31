@@ -339,8 +339,8 @@ head(sort(table(recent$from_name), decreasing = TRUE), 10)
                                     17                                 17 
                          Simon Urbanek                     Duncan Murdoch 
                                     17                                 16 
-                            Ben Bolker    Suharto Anggono Suharto Anggono 
-                                    15                                 14 
+       Suharto Anggono Suharto Anggono                         Ben Bolker 
+                                    14                                 13 
 
 ## Reply network on r-devel
 

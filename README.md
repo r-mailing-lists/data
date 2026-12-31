@@ -119,7 +119,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 
 ## Data overview
 
-**1,044,053** messages across **287** mailing lists
+**1,044,056** messages across **287** mailing lists
 
 | List                       | Messages | Authors | First Message | Last Message |
 |:---------------------------|:---------|:--------|:--------------|:-------------|
@@ -143,7 +143,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | r-package-devel            | 12,446   | 1,131   | May 2015      | Dec 2026     |
 | rcpp-devel                 | 11,011   | 794     | Nov 2009      | May 2026     |
 | unmarked                   | 7,742    | 1,061   | Feb 2010      | Dec 2026     |
-| r-sig-ecology              | 7,685    | 1,319   | Apr 2008      | Dec 2026     |
+| r-sig-ecology              | 7,686    | 1,319   | Apr 2008      | Dec 2026     |
 | distance-sampling          | 6,856    | 1,279   | Sep 1998      | Dec 2026     |
 | r-sig-phylo                | 6,514    | 1,035   | Feb 2008      | Dec 2026     |
 | shinyapps-users            | 6,426    | 1,537   | Nov 2013      | Sep 2018     |
@@ -187,7 +187,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | rkward-users               | 1,446    | 158     | Apr 2007      | Oct 2025     |
 | simmer-devel               | 1,399    | 123     | Apr 2016      | Sep 2024     |
 | genabel-devel              | 1,350    | 64      | Nov 2010      | Dec 2018     |
-| r-packages                 | 1,348    | 571     | Sep 2003      | Dec 2026     |
+| r-packages                 | 1,349    | 572     | Sep 2003      | Dec 2026     |
 | rattle-users               | 1,339    | 306     | Aug 2006      | Aug 2024     |
 | renjin-dev                 | 1,327    | 222     | Aug 2011      | Mar 2023     |
 | tmb-users                  | 1,323    | 178     | Jun 2016      | Oct 2026     |
@@ -225,7 +225,7 @@ contributors), see the [demo analysis](analysis/demo-analysis.md).
 | ggvis                      | 667      | 179     | Aug 2013      | Jun 2024     |
 | nat-user                   | 639      | 103     | Apr 2015      | Jan 2026     |
 | tsdyn                      | 634      | 83      | Dec 2006      | Feb 2024     |
-| r-sig-genetics             | 617      | 61      | May 2008      | Dec 2026     |
+| r-sig-genetics             | 618      | 61      | May 2008      | Dec 2026     |
 | matchit                    | 614      | 158     | Feb 2007      | Jan 2020     |
 | irace-package              | 594      | 102     | Jul 2016      | Sep 2025     |
 | hbayesdm-users             | 562      | 120     | Dec 2016      | Apr 2026     |
